@@ -1,0 +1,41 @@
+<!-- Задание 1: Выбрать все li, кроме li с классом elem -->
+<ul>
+	<li>Элемент 1</li>
+	<li class="elem">Элемент 2</li>
+	<li>Элемент 3</li>
+	<li>Элемент 4</li>
+	<li class="elem">Элемент 5</li>
+	<li>Элемент 6</li>
+</ul>
+<style>
+li:not(.elem) {
+	color: red;
+}
+</style>
+
+<!-- Задание 2: Выбрать все li, кроме первой -->
+<ul>
+	<li>Элемент 1</li>
+	<li>Элемент 2</li>
+	<li>Элемент 3</li>
+	<li>Элемент 4</li>
+</ul>
+<style>
+li:not(:first-child) {
+	color: green;
+}
+</style>
+
+<!-- Задание 3: Выбрать все li, кроме первой и последней -->
+<ul>
+	<li>Элемент 1</li>
+	<li>Элемент 2</li>
+	<li>Элемент 3</li>
+	<li>Элемент 4</li>
+	<li>Элемент 5</li>
+</ul>
+<style>
+li:not(:first-child):not(:last-child) {
+	background-color: #eee;
+}
+</style>
